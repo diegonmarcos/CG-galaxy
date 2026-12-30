@@ -1,0 +1,8 @@
+{
+  "name": "Galaxy-Gaia",
+  "world": {
+    "_doc": "#2501 read by CG-galaxy worlds/gen-worlds.py. source origin: no release bundle (this repo is private and its models are licensed assets); the app keeps an offline copy downloaded from the published site.",
+    "id": "galaxy-gaia",
+    "source": "origin"
+  }
+}

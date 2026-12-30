@@ -1,0 +1,9 @@
+{
+  "_doc": "#2501 the galaxy world list's declaration. worlds.json (repo root) is GENERATED from this and every b_Projects/*/build.json by worlds/gen-worlds.py; never edit it. A new b_Projects/<id>/ with a build.json appears by itself at the next Ship. imported/ holds byte copies of the build.json of galaxy repos this public repo cannot read (refresh: gen-worlds.py --import <checkout>). favs are other authors' sites: their files are NEVER committed or released here; the app keeps an offline copy on the device, downloaded from their own origin, and credits and links that origin. Republishing one would need its author's permission.",
+  "pages_base": "https://diegonmarcos.github.io/",
+  "release_base": "https://github.com/diegonmarcos/CG-galaxy/releases/download/worlds/",
+  "favs": [
+    {"id": "floor796", "name": "floor796", "url": "https://floor796.com", "credit": "floor796.com, a work of its own author. Not republished here."},
+    {"id": "cyber-city-orion", "name": "Cyber City Orion", "url": "https://orion.adrianred.com/", "credit": "Cyber City Orion by Adrian Red, orion.adrianred.com. Not republished here."}
+  ]
+}
