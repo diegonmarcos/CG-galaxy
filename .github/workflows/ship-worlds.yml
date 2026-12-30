@@ -55,7 +55,7 @@ jobs:
           cp -r _pages/b_Projects/_galaxy-engine b_Projects/
           for id in $(python3 worlds/gen-worlds.py --bundles); do
             echo "::group::$id"
-            (cd "b_Projects/$id" && rm -rf dist && npm install --no-audit --no-fund)
+            (cd "b_Projects/$id" && rm -rf dist && npm install --no-audit --no-fund --legacy-peer-deps)   # as the Pages engine installs them
             ln -sfn "$id/node_modules" b_Projects/node_modules   # the shared engine's imports resolve from this world's packages
             (cd "b_Projects/$id" && npm run build)
             python3 worlds/bundle.py "$id" "b_Projects/$id/dist" "$RUNNER_TEMP/worlds" "$GITHUB_SHA"
